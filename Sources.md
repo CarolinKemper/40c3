@@ -1,10 +1,3 @@
-[[#Intro]]
-[[#The DMA]]
-[[#Big Tech Playbook]]
-[[#Now what?]]
-[[#Roadsigns for Model Citizens]]
-[[#Further Reading]]
-
 # Intro
 
 | Slide | Resource                                                                                |
