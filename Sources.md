@@ -60,31 +60,50 @@
 ## Solutions
 
 OpenOffice: https://www.openoffice.org/
+
 LibreOffice: https://kab.libreoffice.org/
+
 OnlyOffice: https://www.onlyoffice.com/
+
 openDesk: https://www.opendesk.eu/en
+
 Signal: https://signal.org/
+
 Brave Browser: https://brave.com/
+
 Mastodon: https://mastodon.social/
+
 AI Potluck: https://www.aipotluck.org/
 
+
 ## Activism
+
 Algorithm Watch: https://algorithmwatch.org/
+
 EDRi: https://edri.org/
+
 Tech Workers Coalition: https://techworkerscoalition.org/
+
 EuroStack: https://eurostack.eu/
+
 People vs. Big Tech: https://peoplevsbig.tech/
+
 
 ## Community
 
 Chaos Computer Club: https://www.ccc.de/
+
 Cables of Resistance: [https://cableresist.de/#manifest](https://cableresist.de/)
 
 Luddites Berlin: https://luddites-berlin.net/
 
+
 ## Resources
+
 AI Resist List: https://airesistlist.org/
+
 r/BuyFromEU: https://www.reddit.com/r/BuyFromEU/
+
 European Alternatives: [https://european-alternatives.eu/alternatives-to](https://european-alternatives.eu/alternatives-to)
 
 
