@@ -113,7 +113,9 @@ European Alternatives: [https://european-alternatives.eu/alternatives-to](https:
 - Hooker, S., On the Slow Death of Scaling (December 06, 2025). [http://dx.doi.org/10.2139/ssrn.5877662](https://dx.doi.org/10.2139/ssrn.5877662)
 - Picht, P.G., DMA Innovation  (March 13, 2026). [http://dx.doi.org/10.2139/ssrn.6409478](https://dx.doi.org/10.2139/ssrn.6409478)
 - Poell, T., Nieborg, D., & van Dijck, J. (2019). Platformisation. Internet Policy Review, 8(4). https://doi.org/10.14763/2019.4.1425
+- Rikap, C. (2026), The Rulers Corporate Power in the Age of AI and the Cloud. ISBN [978-1-80429-735-3](https://www.versobooks.com/products/3259-the-rulers).
 - Vipra, J., & Korinek, A. (2023). Market concentration implications of foundation models. [arXiv:2311.01550](https://arxiv.org/abs/2311.01550)_.
+- van der Vlist, F., Helmond, A., & Ferrari, F. (2024). Big AI: Cloud infrastructure dependence and the industrialisation of artificial intelligence. Big Data & Society, 11(1). [https://doi.org/10.1177/20539517241232630](https://doi.org/10.1177/20539517241232630)
 - Wu, T. (2025). The Age of Extraction: How Tech Platforms Conquered the Economy and Threaten Our Future Prosperity. ISBN [9780593321256](https://www.penguin.co.uk/books/447145/the-age-of-extraction-by-wu-tim/9781529967319).
 
 
