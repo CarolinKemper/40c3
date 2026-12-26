@@ -75,6 +75,7 @@ Mastodon: https://mastodon.social/
 
 AI Potluck: https://www.aipotluck.org/
 
+Just the Links - EFF AI Overview Blocker: https://www.eff.org/pages/just-links
 
 ## Activism
 
